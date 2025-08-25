@@ -1,0 +1,557 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		CF8C1C402E5C6C6C00443F7E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CF8C1C2A2E5C6C6A00443F7E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CF8C1C312E5C6C6B00443F7E;
+			remoteInfo = HelloWordlApp;
+		};
+		CF8C1C4A2E5C6C6C00443F7E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CF8C1C2A2E5C6C6A00443F7E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CF8C1C312E5C6C6B00443F7E;
+			remoteInfo = HelloWordlApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		CF8C1C322E5C6C6B00443F7E /* HelloWordlApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HelloWordlApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CF8C1C3F2E5C6C6C00443F7E /* HelloWordlAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HelloWordlAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CF8C1C492E5C6C6C00443F7E /* HelloWordlAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HelloWordlAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		CF8C1C342E5C6C6B00443F7E /* HelloWordlApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = HelloWordlApp;
+			sourceTree = "<group>";
+		};
+		CF8C1C422E5C6C6C00443F7E /* HelloWordlAppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = HelloWordlAppTests;
+			sourceTree = "<group>";
+		};
+		CF8C1C4C2E5C6C6C00443F7E /* HelloWordlAppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = HelloWordlAppUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CF8C1C2F2E5C6C6B00443F7E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF8C1C3C2E5C6C6C00443F7E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF8C1C462E5C6C6C00443F7E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CF8C1C292E5C6C6A00443F7E = {
+			isa = PBXGroup;
+			children = (
+				CF8C1C342E5C6C6B00443F7E /* HelloWordlApp */,
+				CF8C1C422E5C6C6C00443F7E /* HelloWordlAppTests */,
+				CF8C1C4C2E5C6C6C00443F7E /* HelloWordlAppUITests */,
+				CF8C1C332E5C6C6B00443F7E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CF8C1C332E5C6C6B00443F7E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CF8C1C322E5C6C6B00443F7E /* HelloWordlApp.app */,
+				CF8C1C3F2E5C6C6C00443F7E /* HelloWordlAppTests.xctest */,
+				CF8C1C492E5C6C6C00443F7E /* HelloWordlAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CF8C1C312E5C6C6B00443F7E /* HelloWordlApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF8C1C532E5C6C6C00443F7E /* Build configuration list for PBXNativeTarget "HelloWordlApp" */;
+			buildPhases = (
+				CF8C1C2E2E5C6C6B00443F7E /* Sources */,
+				CF8C1C2F2E5C6C6B00443F7E /* Frameworks */,
+				CF8C1C302E5C6C6B00443F7E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CF8C1C342E5C6C6B00443F7E /* HelloWordlApp */,
+			);
+			name = HelloWordlApp;
+			packageProductDependencies = (
+			);
+			productName = HelloWordlApp;
+			productReference = CF8C1C322E5C6C6B00443F7E /* HelloWordlApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CF8C1C3E2E5C6C6C00443F7E /* HelloWordlAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF8C1C562E5C6C6C00443F7E /* Build configuration list for PBXNativeTarget "HelloWordlAppTests" */;
+			buildPhases = (
+				CF8C1C3B2E5C6C6C00443F7E /* Sources */,
+				CF8C1C3C2E5C6C6C00443F7E /* Frameworks */,
+				CF8C1C3D2E5C6C6C00443F7E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CF8C1C412E5C6C6C00443F7E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CF8C1C422E5C6C6C00443F7E /* HelloWordlAppTests */,
+			);
+			name = HelloWordlAppTests;
+			packageProductDependencies = (
+			);
+			productName = HelloWordlAppTests;
+			productReference = CF8C1C3F2E5C6C6C00443F7E /* HelloWordlAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CF8C1C482E5C6C6C00443F7E /* HelloWordlAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF8C1C592E5C6C6C00443F7E /* Build configuration list for PBXNativeTarget "HelloWordlAppUITests" */;
+			buildPhases = (
+				CF8C1C452E5C6C6C00443F7E /* Sources */,
+				CF8C1C462E5C6C6C00443F7E /* Frameworks */,
+				CF8C1C472E5C6C6C00443F7E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CF8C1C4B2E5C6C6C00443F7E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CF8C1C4C2E5C6C6C00443F7E /* HelloWordlAppUITests */,
+			);
+			name = HelloWordlAppUITests;
+			packageProductDependencies = (
+			);
+			productName = HelloWordlAppUITests;
+			productReference = CF8C1C492E5C6C6C00443F7E /* HelloWordlAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CF8C1C2A2E5C6C6A00443F7E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					CF8C1C312E5C6C6B00443F7E = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					CF8C1C3E2E5C6C6C00443F7E = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = CF8C1C312E5C6C6B00443F7E;
+					};
+					CF8C1C482E5C6C6C00443F7E = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = CF8C1C312E5C6C6B00443F7E;
+					};
+				};
+			};
+			buildConfigurationList = CF8C1C2D2E5C6C6A00443F7E /* Build configuration list for PBXProject "I" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CF8C1C292E5C6C6A00443F7E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CF8C1C332E5C6C6B00443F7E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CF8C1C312E5C6C6B00443F7E /* HelloWordlApp */,
+				CF8C1C3E2E5C6C6C00443F7E /* HelloWordlAppTests */,
+				CF8C1C482E5C6C6C00443F7E /* HelloWordlAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CF8C1C302E5C6C6B00443F7E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF8C1C3D2E5C6C6C00443F7E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF8C1C472E5C6C6C00443F7E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CF8C1C2E2E5C6C6B00443F7E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF8C1C3B2E5C6C6C00443F7E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF8C1C452E5C6C6C00443F7E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CF8C1C412E5C6C6C00443F7E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CF8C1C312E5C6C6B00443F7E /* HelloWordlApp */;
+			targetProxy = CF8C1C402E5C6C6C00443F7E /* PBXContainerItemProxy */;
+		};
+		CF8C1C4B2E5C6C6C00443F7E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CF8C1C312E5C6C6B00443F7E /* HelloWordlApp */;
+			targetProxy = CF8C1C4A2E5C6C6C00443F7E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		CF8C1C512E5C6C6C00443F7E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CF8C1C522E5C6C6C00443F7E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CF8C1C542E5C6C6C00443F7E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9J7X47Q47Y;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joaocastanho.HelloWordlApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CF8C1C552E5C6C6C00443F7E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9J7X47Q47Y;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joaocastanho.HelloWordlApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CF8C1C572E5C6C6C00443F7E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joaocastanho.HelloWordlAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HelloWordlApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HelloWordlApp";
+			};
+			name = Debug;
+		};
+		CF8C1C582E5C6C6C00443F7E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joaocastanho.HelloWordlAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HelloWordlApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HelloWordlApp";
+			};
+			name = Release;
+		};
+		CF8C1C5A2E5C6C6C00443F7E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joaocastanho.HelloWordlAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HelloWordlApp;
+			};
+			name = Debug;
+		};
+		CF8C1C5B2E5C6C6C00443F7E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joaocastanho.HelloWordlAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HelloWordlApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CF8C1C2D2E5C6C6A00443F7E /* Build configuration list for PBXProject "I" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF8C1C512E5C6C6C00443F7E /* Debug */,
+				CF8C1C522E5C6C6C00443F7E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CF8C1C532E5C6C6C00443F7E /* Build configuration list for PBXNativeTarget "HelloWordlApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF8C1C542E5C6C6C00443F7E /* Debug */,
+				CF8C1C552E5C6C6C00443F7E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CF8C1C562E5C6C6C00443F7E /* Build configuration list for PBXNativeTarget "HelloWordlAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF8C1C572E5C6C6C00443F7E /* Debug */,
+				CF8C1C582E5C6C6C00443F7E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CF8C1C592E5C6C6C00443F7E /* Build configuration list for PBXNativeTarget "HelloWordlAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF8C1C5A2E5C6C6C00443F7E /* Debug */,
+				CF8C1C5B2E5C6C6C00443F7E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CF8C1C2A2E5C6C6A00443F7E /* Project object */;
+}
