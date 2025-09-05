@@ -26,13 +26,13 @@
 /* Begin PBXFileReference section */
 		CF8C1C322E5C6C6B00443F7E /* HelloWordlApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HelloWordlApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CF8C1C3F2E5C6C6C00443F7E /* HelloWordlAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HelloWordlAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		CF8C1C492E5C6C6C00443F7E /* HelloWordlAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HelloWordlAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CF8C1C492E5C6C6C00443F7E /* HelloWordlAppUGermanArticleAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HelloWordlAppUGermanArticleAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		CF8C1C342E5C6C6B00443F7E /* HelloWordlApp */ = {
+		CF8C1C342E5C6C6B00443F7E /* GermanArticleApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = HelloWordlApp;
+			path = GermanArticleApp;
 			sourceTree = "<group>";
 		};
 		CF8C1C422E5C6C6C00443F7E /* HelloWordlAppTests */ = {
@@ -75,7 +75,7 @@
 		CF8C1C292E5C6C6A00443F7E = {
 			isa = PBXGroup;
 			children = (
-				CF8C1C342E5C6C6B00443F7E /* HelloWordlApp */,
+				CF8C1C342E5C6C6B00443F7E /* GermanArticleApp */,
 				CF8C1C422E5C6C6C00443F7E /* HelloWordlAppTests */,
 				CF8C1C4C2E5C6C6C00443F7E /* HelloWordlAppUITests */,
 				CF8C1C332E5C6C6B00443F7E /* Products */,
@@ -87,7 +87,7 @@
 			children = (
 				CF8C1C322E5C6C6B00443F7E /* HelloWordlApp.app */,
 				CF8C1C3F2E5C6C6C00443F7E /* HelloWordlAppTests.xctest */,
-				CF8C1C492E5C6C6C00443F7E /* HelloWordlAppUITests.xctest */,
+				CF8C1C492E5C6C6C00443F7E /* HelloWordlAppUGermanArticleAppTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -108,7 +108,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				CF8C1C342E5C6C6B00443F7E /* HelloWordlApp */,
+				CF8C1C342E5C6C6B00443F7E /* GermanArticleApp */,
 			);
 			name = HelloWordlApp;
 			packageProductDependencies = (
@@ -140,9 +140,9 @@
 			productReference = CF8C1C3F2E5C6C6C00443F7E /* HelloWordlAppTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		CF8C1C482E5C6C6C00443F7E /* HelloWordlAppUITests */ = {
+		CF8C1C482E5C6C6C00443F7E /* HelloWordlAppUGermanArticleAppTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = CF8C1C592E5C6C6C00443F7E /* Build configuration list for PBXNativeTarget "HelloWordlAppUITests" */;
+			buildConfigurationList = CF8C1C592E5C6C6C00443F7E /* Build configuration list for PBXNativeTarget "HelloWordlAppUGermanArticleAppTests" */;
 			buildPhases = (
 				CF8C1C452E5C6C6C00443F7E /* Sources */,
 				CF8C1C462E5C6C6C00443F7E /* Frameworks */,
@@ -156,11 +156,11 @@
 			fileSystemSynchronizedGroups = (
 				CF8C1C4C2E5C6C6C00443F7E /* HelloWordlAppUITests */,
 			);
-			name = HelloWordlAppUITests;
+			name = HelloWordlAppUGermanArticleAppTests;
 			packageProductDependencies = (
 			);
 			productName = HelloWordlAppUITests;
-			productReference = CF8C1C492E5C6C6C00443F7E /* HelloWordlAppUITests.xctest */;
+			productReference = CF8C1C492E5C6C6C00443F7E /* HelloWordlAppUGermanArticleAppTests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -186,7 +186,7 @@
 					};
 				};
 			};
-			buildConfigurationList = CF8C1C2D2E5C6C6A00443F7E /* Build configuration list for PBXProject "I" */;
+			buildConfigurationList = CF8C1C2D2E5C6C6A00443F7E /* Build configuration list for PBXProject "GermanArticleApp" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -202,7 +202,7 @@
 			targets = (
 				CF8C1C312E5C6C6B00443F7E /* HelloWordlApp */,
 				CF8C1C3E2E5C6C6C00443F7E /* HelloWordlAppTests */,
-				CF8C1C482E5C6C6C00443F7E /* HelloWordlAppUITests */,
+				CF8C1C482E5C6C6C00443F7E /* HelloWordlAppUGermanArticleAppTests */,
 			);
 		};
 /* End PBXProject section */
@@ -398,6 +398,7 @@
 				DEVELOPMENT_TEAM = 9J7X47Q47Y;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "German Articles";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -426,6 +427,7 @@
 				DEVELOPMENT_TEAM = 9J7X47Q47Y;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "German Articles";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -458,7 +460,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HelloWordlApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HelloWordlApp";
+				TEST_HOST = "$(BUGermanArticleAppLT_PRODUCTS_DGermanArticleAppR)/HelloWordlApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HelloWordlApp";
 			};
 			name = Debug;
 		};
@@ -476,7 +478,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HelloWordlApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HelloWordlApp";
+				TEST_HOST = "$(BUGermanArticleAppLT_PRODUCTS_DGermanArticleAppR)/HelloWordlApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HelloWordlApp";
 			};
 			name = Release;
 		};
@@ -515,7 +517,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		CF8C1C2D2E5C6C6A00443F7E /* Build configuration list for PBXProject "I" */ = {
+		CF8C1C2D2E5C6C6A00443F7E /* Build configuration list for PBXProject "GermanArticleApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				CF8C1C512E5C6C6C00443F7E /* Debug */,
@@ -542,7 +544,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		CF8C1C592E5C6C6C00443F7E /* Build configuration list for PBXNativeTarget "HelloWordlAppUITests" */ = {
+		CF8C1C592E5C6C6C00443F7E /* Build configuration list for PBXNativeTarget "HelloWordlAppUGermanArticleAppTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				CF8C1C5A2E5C6C6C00443F7E /* Debug */,
